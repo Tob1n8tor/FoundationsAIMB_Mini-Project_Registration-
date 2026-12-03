@@ -1,0 +1,6 @@
+Source,Dice,%|J|<=0,SDlogJ
+"Paper (Table 3, Test, 17x115 std)",0.754 ± 0.124,1.579 ± 0.328,—
+"Official Repo README (Test, trilinear warp)",0.753 ± 0.123,1.579 ± 0.328,—
+Ours (Official 17x115 analysis.py aggregation),0.753 ± 0.126,1.502 ± 0.342,0.1264 ± 0.0140
+"Ours (Across-case mean ± std, 17 groups)",0.753 ± 0.030,1.502 ± 0.342,0.1264 ± 0.0140
+"Ours (Across-case mean ± std, 30 individual VOI)",0.751 ± 0.030,1.502 ± 0.342,0.1264 ± 0.0140

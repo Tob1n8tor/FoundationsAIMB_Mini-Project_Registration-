@@ -1,0 +1,2 @@
+experiment,variant,dataset,n_pairs,dice_mean,dice_std,dice_raw_mean,hd95_mean,hd95_std,sdlogj_mean,sdlogj_std,nonpos_jac_pct_mean,nonpos_jac_pct_std,total_runtime_sec,avg_runtime_sec
+task2_oasis_transmorph,TransMorph-OASIS,OASIS,19,0.8575365400878012,0.014181493255769615,0.5718461294038363,1.4594028404163708,0.32529500323012467,0.12526096045522375,0.01516991414321682,0.8068006319509712,0.138576575081769,109.84,0.641

@@ -1,0 +1,3 @@
+Dataset,Protocol,Label Set,Dice (mean ± std across cases),%|J|<=0 (mean ± std),SDlogJ (mean ± std)
+"OASIS (Val, N=19)",Inter-patient (semi-sup. Dice+LNCC),35 FreeSurfer structures (NN warp),0.8575 ± 0.0142,0.807 ± 0.139,0.1253 ± 0.0152
+"IXI (Test, N=115)",Atlas-to-patient (unsup. LNCC),30 VOI / 17 groups (trilinear warp),0.7511 ± 0.0297 (17-grp: 0.7527),1.502 ± 0.342,0.1264 ± 0.0140
